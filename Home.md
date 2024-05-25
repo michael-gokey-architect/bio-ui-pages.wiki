@@ -8,3 +8,5 @@ Let's talk about Architecture
 
 [What are 5 basic types of architectural diagrams](https://github.com/michael-gokey-architect/bio-ui-pages/wiki/What-are-5-basic-types-of-architectural-diagrams)
 
+[How to design software architecture~ some tips and best practices](https://www.lucidchart.com/blog/how-to-design-software-architecture)
+
