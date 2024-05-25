@@ -4,4 +4,5 @@ Lets link to another page
 
 [Architecture Diagrams via AWS](https://github.com/michael-gokey-architect/bio-ui-pages/wiki/Architecture-Diagrams-via-AWS)
 
-Visualizing Software Architecture
+[Visualizing Software Architecture](https://github.com/michael-gokey-architect/bio-ui-pages/wiki/Visualizing-Software-Architecture)
+
