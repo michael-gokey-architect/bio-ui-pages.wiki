@@ -41,9 +41,9 @@ RDS instances will be automatically placed in one of these subnets, providing fa
 
 
 ***
-in Ohio
+Ohio, us-east-2
 
-**Virtual Private Cloud: Biotool-dev-vpc**
+**Virtual Private Cloud: Biotool-dev-vpc**, 10.1.0.0/16 = 65,536 IPs
 * Public, 10.1.1.0/24 = 256 hosts 
 * Public, 10.1.2.0/24 = 256 hosts
 * Private, 10.1.3.0/24 = 256 hosts
