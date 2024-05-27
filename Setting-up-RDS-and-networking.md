@@ -38,3 +38,31 @@ For a highly available database, ensure at least two subnets in different availa
 3. **Subnet Group Creation**:
 Create a subnet group, a collection of subnets where your RDS instances will reside.
 RDS instances will be automatically placed in one of these subnets, providing fault tolerance.
+
+
+***
+
+
+**Virtual Private Cloud: RDS-Biotool-dev**
+* Public, 10.1.1.0/24 = 256 hosts 
+* Public, 10.1.2.0/24 = 256 hosts
+* Private, 10.1.3.0/24 = 256 hosts
+* Private, 10.1.4.0/24 = 256 hosts
+
+
+**Availability Zones:**
+* **us-east-2a**
+* RDS-Biotool-dev-subnet-public1-us-east-2a
+* RDS-Biotool-dev-subnet-private1-us-east-2a
+* **us-east-2b**
+* RDS-Biotool-dev-subnet-public2-us-east-2b
+* RDS-Biotool-dev-subnet-private2-us-east-2b
+
+**Route tables:**
+* RDS-Biotool-dev-rtb-public
+* RDS-Biotool-dev-rtb-private1-us-east-2a
+* RDS-Biotool-dev-rtb-private2-us-east-2b
+
+**Internet gateway: RDS-Biotool-dev-igw**
+
+**NAT gateways: RDS-Biotool-dev-nat-public1-us-east-2a**
