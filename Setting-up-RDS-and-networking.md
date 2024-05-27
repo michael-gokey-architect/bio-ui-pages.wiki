@@ -43,7 +43,7 @@ RDS instances will be automatically placed in one of these subnets, providing fa
 ***
 
 
-**Virtual Private Cloud: RDS-Biotool-dev**
+**Virtual Private Cloud: Biotool-dev-vpc**
 * Public, 10.1.1.0/24 = 256 hosts 
 * Public, 10.1.2.0/24 = 256 hosts
 * Private, 10.1.3.0/24 = 256 hosts
