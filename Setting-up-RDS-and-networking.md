@@ -15,7 +15,7 @@ Facilitate Multi-AZ deployments, ensuring that if one AZ fails, RDS instances ca
 Contribute to the creation of highly available RDS environments by leveraging redundancy across AZs.
 In the event of a failure in one AZ, the standby RDS instance in another AZ can take over to minimize downtime.
 
-4. Facilitate Regional Resilience:
+4. **Facilitate Regional Resilience**:
 Support the design of robust and resilient architectures by spanning RDS instances across multiple AZs within a selected AWS reign.
 
 5. **Simplify Management**:
