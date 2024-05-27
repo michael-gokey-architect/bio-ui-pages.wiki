@@ -41,7 +41,7 @@ RDS instances will be automatically placed in one of these subnets, providing fa
 
 
 ***
-
+in Ohio
 
 **Virtual Private Cloud: Biotool-dev-vpc**
 * Public, 10.1.1.0/24 = 256 hosts 
@@ -66,3 +66,6 @@ RDS instances will be automatically placed in one of these subnets, providing fa
 **Internet gateway: Biotool-dev-igw**
 
 **NAT gateways: Biotool-dev-nat-public1-us-east-2a**
+
+
+Biotool-dev-db-subnet
