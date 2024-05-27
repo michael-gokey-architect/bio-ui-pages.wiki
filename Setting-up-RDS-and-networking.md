@@ -52,17 +52,17 @@ RDS instances will be automatically placed in one of these subnets, providing fa
 
 **Availability Zones:**
 * **us-east-2a**
-* RDS-Biotool-dev-subnet-public1-us-east-2a
-* RDS-Biotool-dev-subnet-private1-us-east-2a
+* Biotool-dev-subnet-public1-us-east-2a
+* Biotool-dev-subnet-private1-us-east-2a
 * **us-east-2b**
-* RDS-Biotool-dev-subnet-public2-us-east-2b
-* RDS-Biotool-dev-subnet-private2-us-east-2b
+* Biotool-dev-subnet-public2-us-east-2b
+* Biotool-dev-subnet-private2-us-east-2b
 
 **Route tables:**
-* RDS-Biotool-dev-rtb-public
-* RDS-Biotool-dev-rtb-private1-us-east-2a
-* RDS-Biotool-dev-rtb-private2-us-east-2b
+* Biotool-dev-rtb-public
+* Biotool-dev-rtb-private1-us-east-2a
+* Biotool-dev-rtb-private2-us-east-2b
 
-**Internet gateway: RDS-Biotool-dev-igw**
+**Internet gateway: Biotool-dev-igw**
 
-**NAT gateways: RDS-Biotool-dev-nat-public1-us-east-2a**
+**NAT gateways: Biotool-dev-nat-public1-us-east-2a**
