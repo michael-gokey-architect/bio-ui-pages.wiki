@@ -13,4 +13,4 @@ Welcome to the bio-ui-pages wiki!
 ### Let's talk about APIs
 
 
-Setting up RDS and networking
+[Setting up RDS and networking](https://github.com/michael-gokey-architect/bio-ui-pages/wiki/Setting-up-RDS-and-networking)
