@@ -15,4 +15,4 @@ Welcome to the bio-ui-pages wiki!
 
 [Setting up RDS and networking](https://github.com/michael-gokey-architect/bio-ui-pages/wiki/Setting-up-RDS-and-networking)
 
-[XbvXV](https://github.com/michael-gokey-architect/bio-ui-pages/wiki/API-HTTP-and-Swagger-set-up)
+[API HTTP and Swagger set up](https://github.com/michael-gokey-architect/bio-ui-pages/wiki/API-HTTP-and-Swagger-set-up)
