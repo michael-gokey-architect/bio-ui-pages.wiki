@@ -17,7 +17,12 @@ API HTTP and Swagger set up
 * _https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500_
 
 
-HTTP methods, **GET**, **POST **for adding new, **PUT **for updating. In limited cases, _DELETE_.
+HTTP methods, 
+- GET, 
+- POST for adding new, 
+- PUT for updating. In limited cases, 
+- DELETE.
+
 In most cases, I want to see GET (as in **GET/ALL**) and **GET/byID** for almost every endpoint.
 I would also like to see https://swagger.io/docs/specification/adding-examples/ examples in the Swagger to show what is needed. 
 
