@@ -24,13 +24,13 @@ Allow users to focus on other aspects of database administration without dealing
 
 
 ### Key steps in setting up networking for RDS include:
-1. **Reign and VPC Creation**:
-Choose the AWS reign where you want to deploy RDS instances.
+1. **Region and VPC Creation**:
+Choose the AWS region where you want to deploy RDS instances.
 Create a custom VPC rather than using the default VPC for better security.
 Define a CIDR range (IP address range) for the VPC.
 
 2. **Subnet Configuration**:
-Divide the VPC into multiple subnets t separate different workloads and apply distinct security rules.
+Divide the VPC into multiple subnets to separate different workloads and apply distinct security rules.
 Subnets are assigned to specific AWS availability zones, aiming to protect applications from failure.
 Private subnets, which are not accessible from the internet, are often preferred for security reasons.
 For a highly available database, ensure at least two subnets in different availability zones.
